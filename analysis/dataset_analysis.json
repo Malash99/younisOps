@@ -1,0 +1,110 @@
+{
+  "dataset_path": "Dataset\\Raw_Dataset\\Dumbbell path",
+  "analysis_timestamp": "2025-09-04T15:30:44.302852",
+  "file_summary": {
+    "bag_files_count": 6,
+    "tum_files_count": 1,
+    "other_files_count": 0,
+    "total_size_mb": 11327.335657119751
+  },
+  "sensor_information": {
+    "cameras": {
+      "count": 0,
+      "topics": [],
+      "stereo": false
+    },
+    "imu": {
+      "count": 0,
+      "topics": [],
+      "filtered": "unknown"
+    },
+    "other_sensors": []
+  },
+  "bag_file_analyses": [
+    {
+      "topics": {},
+      "connections": {},
+      "message_counts": {},
+      "filename": "ariel_2023-12-21-14-24-42_0.bag",
+      "file_size_mb": 2048.9068031311035
+    },
+    {
+      "topics": {},
+      "connections": {},
+      "message_counts": {},
+      "filename": "ariel_2023-12-21-14-25-37_1.bag",
+      "file_size_mb": 2048.8988485336304
+    },
+    {
+      "topics": {},
+      "connections": {},
+      "message_counts": {},
+      "filename": "ariel_2023-12-21-14-26-32_2.bag",
+      "file_size_mb": 2048.6790714263916
+    },
+    {
+      "topics": {},
+      "connections": {},
+      "message_counts": {},
+      "filename": "ariel_2023-12-21-14-27-27_3.bag",
+      "file_size_mb": 2048.854395866394
+    },
+    {
+      "topics": {},
+      "connections": {},
+      "message_counts": {},
+      "filename": "ariel_2023-12-21-14-28-22_4.bag",
+      "file_size_mb": 2048.672130584717
+    },
+    {
+      "topics": {},
+      "connections": {},
+      "message_counts": {},
+      "filename": "ariel_2023-12-21-14-29-17_5.bag",
+      "file_size_mb": 1081.2753171920776
+    }
+  ],
+  "trajectory_analyses": [
+    {
+      "total_poses": 10595,
+      "sampled_poses": 100,
+      "duration_seconds": 1.9800000190734863,
+      "frequency_hz": 50.50505001853163,
+      "timestamp_start": 1703165083.0179129,
+      "timestamp_end": 1703165084.997913,
+      "position_range_meters": {
+        "x": {
+          "min": 0.3706027644199767,
+          "max": 0.4263050921221279,
+          "range": 0.05570232770215122
+        },
+        "y": {
+          "min": 0.813596586466385,
+          "max": 0.8326308446086359,
+          "range": 0.019034258142250904
+        },
+        "z": {
+          "min": -0.9149873754746556,
+          "max": -0.8929541335732863,
+          "range": 0.022033241901369238
+        }
+      },
+      "format": "TUM trajectory format (timestamp tx ty tz qx qy qz qw)",
+      "coordinate_system": "Likely camera frame or world frame",
+      "quaternion_format": "Hamilton notation (x, y, z, w)",
+      "filename": "qualisys_ariel_odom_traj_8_id6.tum",
+      "file_size_mb": 2.0490903854370117
+    }
+  ],
+  "coordinate_systems_analysis": {
+    "trajectory_frames": [],
+    "likely_frame_types": [
+      "local_frame_or_small_workspace"
+    ]
+  },
+  "recommendations": [
+    "No camera topics detected - verify bag files contain image data",
+    "No IMU topics detected - consider adding IMU data for better state estimation",
+    "Short trajectory sequences - may be limited for full SLAM evaluation"
+  ]
+}

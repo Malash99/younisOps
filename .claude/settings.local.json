@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(rosbag info:*)",
+      "Bash(awk:*)",
+      "Bash(python:*)",
+      "Bash(pip install:*)",
+      "Bash(tree:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

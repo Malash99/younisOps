@@ -1,0 +1,65 @@
+{
+  "analysis_timestamp": "2025-09-04T15:39:27.173784",
+  "dataset_path": "Dataset/Raw_Dataset/Dumbbell path",
+  "bag_analyses": [
+    {
+      "filename": "ariel_2023-12-21-14-24-42_0.bag",
+      "file_size_mb": 2048.9068031311035,
+      "topics_found": 0,
+      "analysis_success": false,
+      "topics": {}
+    },
+    {
+      "filename": "ariel_2023-12-21-14-25-37_1.bag",
+      "file_size_mb": 2048.8988485336304,
+      "topics_found": 0,
+      "analysis_success": false,
+      "topics": {}
+    },
+    {
+      "filename": "ariel_2023-12-21-14-26-32_2.bag",
+      "file_size_mb": 2048.6790714263916,
+      "topics_found": 0,
+      "analysis_success": false,
+      "topics": {}
+    }
+  ],
+  "trajectory_analysis": {
+    "filename": "qualisys_ariel_odom_traj_8_id6.tum",
+    "total_poses": 10595,
+    "duration_seconds": 302.8800001144409,
+    "frequency_hz": 34.98085048863167,
+    "position_range_m": [
+      15.036024341541575,
+      4.495895139897348,
+      0.454791822018064
+    ],
+    "valid_quaternions_percent": 100.0,
+    "workspace_scale": "large"
+  },
+  "sensor_configuration": {
+    "cameras": {
+      "count": 0,
+      "stereo": false,
+      "topics": [],
+      "types": []
+    },
+    "imus": {
+      "count": 0,
+      "filtered": null,
+      "topics": [],
+      "types": []
+    },
+    "other_sensors": []
+  },
+  "definitive_conclusions": {
+    "camera": "NOT DETECTED: No image topics found",
+    "camera_evidence": "No sensor_msgs/Image topics in analyzed bag files",
+    "imu": "NOT DETECTED: No IMU topics found",
+    "imu_evidence": "No sensor_msgs/Imu topics in analyzed bag files",
+    "coordinates": "CONFIRMED: Motion capture world frame (Qualisys)",
+    "workspace": "CONFIRMED: large workspace"
+  },
+  "total_topics_found": 0,
+  "all_topics": {}
+}
