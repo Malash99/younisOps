@@ -208,3 +208,5 @@ __marimo__/
 
 /Dataset/*
 !/Dataset/**/*.tum
+
+/extracted_dataset/

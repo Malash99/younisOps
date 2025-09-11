@@ -5,7 +5,9 @@
       "Bash(awk:*)",
       "Bash(python:*)",
       "Bash(pip install:*)",
-      "Bash(tree:*)"
+      "Bash(tree:*)",
+      "WebFetch(domain:github.com)",
+      "Bash(dir extracted_dataset)"
     ],
     "deny": [],
     "ask": []
